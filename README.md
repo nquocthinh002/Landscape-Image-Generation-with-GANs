@@ -119,10 +119,6 @@ Generated samples and model checkpoints are saved during training.
 
 Training parameters can be adjusted in `train.py` depending on available hardware.
 
-## Author
-
-**Nguyen Quoc Thinh**
-
 AI Engineer Trainee | Machine Learning
 
 GitHub: [nquocthinh002](https://github.com/nquocthinh002)
